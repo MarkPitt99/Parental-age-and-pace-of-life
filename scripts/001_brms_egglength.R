@@ -1990,33 +1990,6 @@ bind_rows(fe,
 
 
 
-#conditional slopes
-slopes_conditional<-bind_rows(
-  summarise_param(slopes_int$slope25, "25.5", "", pd = TRUE, rope = TRUE),
-  summarise_param(slopes_int$slope28, "28.0", "", pd = TRUE, rope = TRUE),
-  summarise_param(slopes_int$slope30.5, "30.5", "", pd = TRUE, rope = TRUE),
-  summarise_param(slopes_int$slope_female , "Female", "", pd = TRUE, rope = TRUE),
-  summarise_param(slopes_int$slope_male , "Male", "", pd = TRUE, rope = TRUE)
-)
-
-#Post-hoc pairwise comparisons [temperature]--------------------
-slope_comparisons<-data.frame(
-  rate.25vs28 = slopes_int$slope28 - slopes_int$slope25,
-  rate.28vs30.5  = slopes_int$slope28- slopes_int$slope30.5,
-  rate.25vs.30.5 = slopes_int$slope30.5 - slopes_int$slope25
-  
-)
-
-
-slope_comparisons_contrasts<-bind_rows(
-  summarise_param(slope_comparisons$rate.25vs28, "28v25", "", pd = TRUE, rope = TRUE),
-  summarise_param(slope_comparisons$rate.28vs30.5, "28v30.5", "", pd = TRUE, rope = TRUE),
-  summarise_param(slope_comparisons$rate.25vs.30.5, "30.5v25", "", pd = TRUE, rope = TRUE)
-)
-
-
-
-
 
 
 
