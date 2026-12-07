@@ -3,6 +3,10 @@
 ##  Note:   Analysis restricted to a small subset of offspring were mated at adulthood
 ##################################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 #===========================================================================
 # 1. SETUP------------------------------------------------------------------
 # ===========================================================================
