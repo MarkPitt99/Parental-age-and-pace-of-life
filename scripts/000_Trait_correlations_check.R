@@ -16,8 +16,8 @@ library(tidyr)  #v.1.3.1
 library(openxlsx) #v.4.2.5.2
 
 ## Load data ------------------------------------------------------------------
-F1data <- readRDS('./raw data/F1_filtered_data06022025.RDS')
-f1stats<-read.xlsx("./raw data/F1_sizetest_28012025.xlsx") #for subset of animals with pronotum measurements 
+F1data <- readRDS('./data/F1_filtered_data06022025.RDS')
+f1stats<-read.xlsx("./data/F1_sizetest_28012025.xlsx") #for subset of animals with pronotum measurements 
 
 #ensuring f1stats are correctly formatted
 f1stats$Pronotum_width<-as.numeric(f1stats$Pronotum_width)
@@ -48,7 +48,7 @@ mating_v_age<-ggscatterstats(data = prepdata2,
   labs(x = "Parents' delta age (weeks; mean-centred)",
        y = "Cumulative number of mating attempts")
 
-ggsave(filename = "./bayesian_plots/Offspring trait plots/mating_versus_age.png",
+ggsave(filename = "./Figures/Plots/mating_versus_age.png",
        plot = mating_v_age, 
        device = "png", 
        bg="transparent",
@@ -72,7 +72,7 @@ mass_pronolength<-ggscatterstats(data = f1stats,
                                  y = Pronotum_length)+
   theme_classic()+labs(x = "F1 Adult Mass (g)", y = "F1 Pronotum Length (mm)")
 
-ggsave(filename = "./bayesian_plots/Offspring trait plots/F1_mass_and_pronotum_length.png",
+ggsave(filename = "./Figures/Plots/F1_mass_and_pronotum_length.png",
        plot = mass_pronolength, 
        device = "png", 
        bg="transparent",
@@ -86,7 +86,7 @@ mass_pronowidth<-ggscatterstats(data = f1stats,
                                 y = Pronotum_width)+
   theme_classic()+labs(x = "F1 Adult Mass (g)", y = "F1 Pronotum width (mm)")
 
-ggsave(filename = "./bayesian_plots/Offspring trait plots/F1_mass_and_pronotum_width.png",
+ggsave(filename = "./Figures/Plots/F1_mass_and_pronotum_width.png",
        plot = mass_pronowidth, 
        device = "png", 
        bg="transparent",
@@ -100,7 +100,7 @@ pronolength_pronowidth<-ggscatterstats(data = f1stats,
                                        y = Pronotum_width)+
   theme_classic()+labs(x = "F1 Pronotum Length (mm)", y = "F1 Pronotum width (mm)")
 
-ggsave(filename = "./bayesian_plots/Offspring trait plots/F1_pronotum_length_and_pronotum_width.png",
+ggsave(filename = "./Figures/Plots/F1_pronotum_length_and_pronotum_width.png",
        plot = pronolength_pronowidth, 
        device = "png", 
        bg="transparent",
