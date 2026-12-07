@@ -136,7 +136,7 @@ forestplot<-ggplot(data = all_SMD,
 
 
  # to save plot
-ggsave(filename = "./bayesian_plots/offspring trait plots/forest_plot.png",
+ggsave(filename = "./Figures/Plots/forest_plot.png",
        plot = forestplot, 
        bg="transparent",
        device = "png", 
