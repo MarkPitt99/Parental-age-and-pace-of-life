@@ -18,3 +18,5 @@ The R code used is available in  [`scripts`](https://github.com/MarkPitt99/Paren
 * [`README_data.md`](https://github.com/MarkPitt99/Parental-age-and-pace-of-life/blob/main/data/README.md): The metadata file with descriptions of each of the terms used in the main datasets.
   
 - [`Figures`](https://github.com/MarkPitt99/Parental-age-and-pace-of-life/tree/main/Figures): Contains all the figures that appear in the main manuscript ([`main manuscript figures`](https://github.com/MarkPitt99/Parental-age-and-pace-of-life/tree/main/Figures/Main%20manuscript%20figures)).
+
+Please note that to restore the packages used in our analysis, the package renv will need to be installed, and the function renv::restore() should be called in the rscripts.
