@@ -6,6 +6,10 @@
 #parameters are affected by increasing parental age.
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
 # ===========================================================================
@@ -41,7 +45,7 @@ options(mc.cores = parallel::detectCores())
 # ===========================================================================
 
 #read data for animals that are to be included in this analysis#
-F1data<-readRDS("./raw data/F1_filtered_data06022025.RDS")
+F1data<-readRDS("./data/F1_filtered_data06022025.RDS")
 length(unique(F1data$F1_ID))#1317 offspring 
 
 #Only retaining animals that survived to adulthood
