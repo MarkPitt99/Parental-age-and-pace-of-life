@@ -5,6 +5,10 @@
 #Does increasing parental age deterimentally affect offspring adult baseline or age-specific mortality?
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
 # ===========================================================================
