@@ -4,6 +4,10 @@
 ##  Note:   Analysis restricted to offspring that survived to adulthood and those that were weighed
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 #===========================================================================
 # 1. SETUP------------------------------------------------------------------
 # ===========================================================================
