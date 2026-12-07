@@ -26,7 +26,7 @@ library(cowplot) #v.1.1.3
 # ===========================================================================
 
 #2.1. Importing data------------
-F1data<-readRDS("./data/BaSTA data/adult_basta_data.RDS")
+F1data<-readRDS("./data/adult_basta_data.RDS")
 F1data<-as.data.frame(F1data)
 length(unique(F1data$ID))
 #939 offspring from 77 parent pairs that had reliably estimated adult emergence dates
