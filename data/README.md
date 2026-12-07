@@ -1,12 +1,12 @@
 ---
-# **Datasets for the paper:** "*Parental age accelerates offspring pace-of-life*"
+# **Datasets for the paper:** "*Parental age at reproduction accelerates offspring adult emergence with no apparent effects on reproductive success*"
 
 This folder contains the data that was collected and analysed as part of a project investigating parental age effects 
 on offspring life-history traits.
 
 ------------------------------------------------------------------------
 
-Mark D. Pitt, Brendan O’Connor, Timothy D. Sheen, Davide M. Dominoni, Tom Tregenza, Jelle J. Boonekamp. **Parental age at reproduction accelerates offspring pace of life**. 
+Mark D. Pitt, Brendan O’Connor, Timothy D. Sheen, Davide M. Dominoni, Tom Tregenza, Jelle J. Boonekamp. **Parental age at reproduction accelerates offspring adult emergence with no apparent effects on reproductive success**. 
 *bioRxiv*. [DOI:10.64898/2026.04.14.718189](https://www.biorxiv.org/content/10.64898/2026.04.14.718189v2.full)
 
 ------------------------------------------------------------------------
