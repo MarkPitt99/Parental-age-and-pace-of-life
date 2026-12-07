@@ -1,0 +1,2 @@
+Folder containing a collection of models from brms (note that this folder contains many models that were later excluded).
+The read.RDS lines of code in each of the model scripts will restore the correct models.
