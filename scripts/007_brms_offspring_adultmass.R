@@ -3,6 +3,9 @@
 ##  Note:   Analysis restricted to offspring that survived to adulthood
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
 
 #===========================================================================
 # 1. SETUP------------------------------------------------------------------
@@ -43,7 +46,7 @@ color_scheme_set("teal")
 
 ## Load and filter data -------------------------------------------------------
 F1data <- readRDS("./data/F1_filtered_data06022025.RDS")
-length(unique(F1data$F1_ID))  # 1316 offspring
+length(unique(F1data$F1_ID))  # 1317 offspring
 
 # Retain only adults with a recorded mass
 data1 <- F1data %>%
