@@ -6,6 +6,9 @@
 #parameters are affected by parental age
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
 
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
