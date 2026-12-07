@@ -9,6 +9,10 @@
 # 1. SETUP--------------------------------------------------------------------
 # ===========================================================================
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 ## Libraries ------------------------------------------------------------------
 library(dplyr)  #v.1.1.4
 library(BaSTA) #v.2.0.2
