@@ -202,4 +202,73 @@ Includes information on the survival and removal times of all 156 parent animals
 
 -   Column S: **time_in_study** - numeric (weeks) - *The total duration of time that a parent animal spent within the study before either dying or being experimentally removed. Calculated as the difference between the first mating date and the removal date.*
 
+------------------------------------------------------------------------
 
+### RDS FILE 4: F0_egglengthdata.RDS
+
+This RDS file includes information on the size of the eggs laid by the parents, alongside some additional details on the development of these eggs, as well as the number of hatched offspring and fecundity of this generation. This data was used to describe how an advanced parental age affected both the size (length; in mm), and variability, of the eggs laid on both the day of laying (day 0) and five days into incubation (day five; where egg size is believed to peak in size). Also includes additional information on the F0 parents that isn't relevant for this analysis. 
+
+#### Key:
+
+-   Column A: **female_id** - ID- *The unique identifier assigned to each individual mother (i.e., the mother in the experimental F0 pair that formed the parental generation).*
+
+-   Column B: **timepoint** - numeric - *The numeric identifer given to each mating attempt.
+  Mothers had up to 8 mating attempts from which we collected and housed offspring to be included in the study.*
+
+-   Column C: **d5_eye_distance** - numeric - *Not included in our analysis. A measure of the development of the offspring. For each egg on day 5, the distance of the eyespot to the anterior pole of the egg was measured (in mm; this was later divided by the total length of the egg to give an eyespot/length ratio, which was thought to provide a continous measure of developmental progress.*
+
+-   Column D: **eyespot_ratio** - numeric - *Not included in our analysis. A measure of the development of the offspring. The developmental ratio for the egg five days into development. This measure reflects the d5_eye_distance divided by the total length of the egg to give the eyespot/length ratio, which was thought to give a continous measure of developmental progress. Values of this measure should only be looked at on day five, since the same egg was not measured on both day 0 and day 5.*
+
+-   Column F: **day** - category - *The day at which the egg was measured. Eggs were measured (in mm) using the line measurement tool in ImageJ. Day was included as a fixed effect within our models.*
+
+-   Column G: **egg_length** - numeric - *The length of the egg (in mm). Five eggs were randomly selected to be measured from each batch of eggs on either day 0 or day 5. This is the response of our egg length models.*
+
+ -   Column H: **avg.age** - numeric (weeks) - *The average age of the mother across all mating attempts resulting in succesfully laid eggs (in weeks; notice that this is slightly different to the way in which average age was calculated for the offspring generation).
+  A fixed measure of the mother's average age of reproduction that is shared and stable across all offspring in a family. Used as a measure of any quality effects.*
+
+ -   Column I: **male_id** - ID - *The Identity of the male in the pair in which the female was mated with throughout their full duration in the study.*
+
+ -   Column J: **PairID** - ID - *The unique identifier given to the pair of parent animals.*
+
+ -   Column K: **hatch_date** -  date(yyyy-mm-dd) - *The date that the F0 mother hatched.*
+
+ -   Column L: **death_date** -  date(yyyy-mm-dd) - *The date that the F0 mother died.*
+
+-   Column M: **temperature** - Category - *The temperature treatment that parent pairs were moved to following their first mating attempt.
+  Parents' were assigned to be maintained under one of the three following temperature treatments for the full duration of the study: 25.5°C, 28.0°C, or 30.5°C.*
+
+-   Column N: **female_mass** - numeric (g) - *The weight of the F0 mother (in grams).*
+
+-   Column O: **male_mass** - numeric (g) - *The weight of the F0 father (in grams).*
+
+-   Column P: **age_at_mating** - numeric  (in weeks) - *The exact age of the mother at each mating attempt.*
+
+-   Column Q: **age_at_mating** - numeric  (in weeks) - *The exact age of the mother at each mating attempt.*
+
+-   Column R: **Mother_ID** - ID - *The identity of the colony mother for this experimental individual.*
+
+-   Column S: **Father_ID** - ID - *The identity of the colony father for this experimental individual.*
+
+-   Column T & U: **remove_time & death_time** - *used for inspecting data, not included in any analysis*
+
+-   Column V:  **egg_count_b1** - numeric (count)- *The number of eggs laid in the first batch of eggs produced by the parent pair*
+
+-   Column W:  **egg_count_b3** - numeric (count)- *The number of eggs laid in the third batch of eggs produced by the parent pair*
+
+-   Column X:  **egg_count** - numeric (count)- *The total number of eggs laid by each parent pair at the given timepoint*
+
+-   Column Y - BA:  **length_d0, length_d5, development** - numeric (count)- *old columns that are still present in this data frame. These are captured by the "length" column in this pivoted dataset. Columns should have been removed.*
+
+-  Column Y - BB:  **nymph_count** - numeric (count) - *The number of F1 offspring hatched in the first batch of eggs laid by the F0 parent pairs.*
+
+-  Column BC: **egg_counts** - numeric (count) - duplicated from "egg count".
+
+-  Column BD: **delta_age** - numeric (weeks) - *The mother's Δage at reproduction when the eggs were laid, reflecting the parents actual age at mating (relative to their mean age).
+  This value was calculated by taking the following: **age_at_mating - avg.age**.
+  This value varies across egg measurements within individual females depending on the age of the mother at the time of laying.*
+
+-  Column BE: **avg.age_scaled** - numeric (SD) - *The Z-scaled average age measurement. Included in all models as a fixed effect.*
+
+-  Column BF: **mothers_bodymass-scaled** - numeric (SD) - *The Z-scaled maternal mass measurement. Included in all models as a fixed effect.*
+
+-  Column BG -bh: **delta_age_scaled & delta.age** - numeric (SD) - *The Z-scaled within-subject age measurement (duplicated accidentally into two columns with the same values). Delta.age included in all models as a fixed effect.*
