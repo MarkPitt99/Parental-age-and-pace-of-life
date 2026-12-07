@@ -3,22 +3,12 @@
 ##  Note:   using a lognormal model
 ##Including all of the measured eggs within a single model
 ###############################################################################
-
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
 # ===========================================================================
-
-#Locking the following to the correct versions mentioned in our manuscript
-renv::install("BaSTA@2.0.2") #need to correct version number in the revised manuscript
-renv::install("brms@2.21.0") #this is the correct version used in the manuscript
-renv::install("xfun")
-renv::install("cmdstanr", repos = c('https://stan-dev.r-universe.dev', getOption("repos")))
-
-#Use cmdstanr throughout so ensure a version is available on your local desktop
-cmdstanr::set_cmdstan_path("C:/Users/markd/.cmdstan/cmdstan-2.40.0")
-cmdstanr::cmdstan_version()
-renv::snapshot(packages = "cmdstanr") #snapshot at version 0.9.0
-
 library(dplyr) #v.1.1.4
 library(tidyr)  #v.1.3.1
 library(ggplot2) #v.4.0.0
@@ -45,7 +35,6 @@ library(hexbin)#v.1.28.6
 ## Stan backend -------------------------------------------------------------
 options(brms.backend = "cmdstanr") #useses cmdstan v.2.40.0
 options(mc.cores = parallel::detectCores())
-
 
 # ===========================================================================
 # 2. DATA ORGANISATION-------------------------------------------------------
