@@ -2,6 +2,10 @@
 ##  Script: Looking at correlations between variables (paternal and maternal age, number of mating attempts and delta age)
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 # ===========================================================================
 # 1. SETUP-------------------------------------------------------------------
 # ===========================================================================
