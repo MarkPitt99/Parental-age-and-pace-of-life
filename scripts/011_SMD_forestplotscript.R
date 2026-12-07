@@ -15,17 +15,17 @@ library(projpred)
 
 
 #----------Loading necessary SMD estimates----------------------
-egglength_d0_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/egglength_SMD_d0_SMD")
-egglength_d5_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/egglength_SMD_d5_SMD")
-hatching_SMD <-readRDS("scripts/model_outputs/Offspring Trait Models/hatching_SMD")
-fecundity_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/fecundity_SMD")
-dev_time_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/dev_time_SMD")
-growth_rate_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/growth_rate_SMD.rda")
-juvsurv_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/juvsurv_SMD")
-early_life_surv_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/early_life_surv_SMD")
-Total_lifespan_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/Total_lifespan_SMD")
-mass_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/mass_SMD")
-adult_lifespan_SMD<-readRDS("scripts/model_outputs/Offspring Trait Models/adult_lifespan_SMD")
+egglength_d0_SMD<-readRDS("scripts/model_outputs/egglength_SMD_d0_SMD")
+egglength_d5_SMD<-readRDS("scripts/model_outputs/egglength_SMD_d5_SMD")
+hatching_SMD <-readRDS("scripts/model_outputs/hatching_SMD")
+fecundity_SMD<-readRDS("scripts/model_outputs/fecundity_SMD")
+dev_time_SMD<-readRDS("scripts/model_outputs/dev_time_SMD")
+growth_rate_SMD<-readRDS("scripts/model_outputs/growth_rate_SMD.rda")
+juvsurv_SMD<-readRDS("scripts/model_outputs/juvsurv_SMD")
+early_life_surv_SMD<-readRDS("scripts/model_outputs/early_life_surv_SMD")
+Total_lifespan_SMD<-readRDS("scripts/model_outputs/Total_lifespan_SMD")
+mass_SMD<-readRDS("scripts/model_outputs/mass_SMD")
+adult_lifespan_SMD<-readRDS("scripts/model_outputs/adult_lifespan_SMD")
 
 
 
