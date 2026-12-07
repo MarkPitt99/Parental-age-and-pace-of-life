@@ -4,6 +4,10 @@
 #This script removes early-life mortality (as this period is not well-captured by the bathtub model)
 ###############################################################################
 
+#Ensure that packages are restored using renv::restore()
+install.packages("renv")
+renv::restore()
+
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
 # ===========================================================================
