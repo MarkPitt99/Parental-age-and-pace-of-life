@@ -6,16 +6,9 @@
 #this functions more as a visual, exploratory confirmation that temperature affects removal/survival times of the parents
 ###############################################################################
 
-#Chapter 1 uses a different version of GGplot --> ensure each project has its own set of scripts
+#Ensure that packages are restored using renv::restore()
 install.packages("renv")
-renv::init() #creates a project specific library (all packages that we have used are stored in here)
-renv::install("ggplot2@4.0.0")
-renv::install("survminer")   # if it isn't already in the project library
-renv::install("litedown")
-renv::install("knitr")
-renv::snapshot(packages = "xfun")
-renv::snapshot(packages = "survminer")  
-renv::snapshot(packages = "knitr")  
+renv::restore()
 
 # ===========================================================================
 # 1. SETUP--------------------------------------------------------------------
